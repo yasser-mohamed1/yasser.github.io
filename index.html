@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yasser Mohamed | Software Engineer</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="antialiased">
+    <header class="glass-nav sticky top-0 z-50">
+      <nav class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <a
+            href="#home"
+            class="text-2xl font-bold text-white transition-colors hover:text-accent"
+          >
+            Yasser Mohamed
+          </a>
+
+          <div class="hidden md:flex space-x-6">
+            <a
+              href="#about"
+              class="text-gray-300 hover:text-accent transition-colors font-medium"
+              >About</a
+            >
+            <a
+              href="#skills"
+              class="text-gray-300 hover:text-accent transition-colors font-medium"
+              >Skills</a
+            >
+            <a
+              href="#experience"
+              class="text-gray-300 hover:text-accent transition-colors font-medium"
+              >Experience</a
+            >
+            <a
+              href="#projects"
+              class="text-gray-300 hover:text-accent transition-colors font-medium"
+              >Projects</a
+            >
+            <a
+              href="#contact"
+              class="text-gray-300 hover:text-accent transition-colors font-medium"
+              >Contact</a
+            >
+          </div>
+
+          <button
+            id="mobile-menu-btn"
+            class="md:hidden p-2 rounded-md text-gray-300 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white"
+          >
+            <span class="sr-only">Open main menu</span>
+            <svg
+              id="icon-menu"
+              class="h-6 w-6 block"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16m-7 6h7"
+              />
+            </svg>
+            <svg
+              id="icon-close"
+              class="h-6 w-6 hidden"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden absolute top-20 left-0 w-full glass-nav shadow-lg"
+      >
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <a
+            href="#about"
+            class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-accent hover:bg-gray-700"
+            >About</a
+          >
+          <a
+            href="#skills"
+            class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-accent hover:bg-gray-700"
+            >Skills</a
+          >
+          <a
+            href="#experience"
+            class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-accent hover:bg-gray-700"
+            >Experience</a
+          >
+          <a
+            href="#projects"
+            class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-accent hover:bg-gray-700"
+            >Projects</a
+          >
+          <a
+            href="#contact"
+            class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-accent hover:bg-gray-700"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section
+        id="home"
+        class="min-h-[calc(100vh-80px)] flex items-center justify-center text-center px-4 py-20"
+      >
+        <div>
+          <h1
+            class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white leading-tight hero-fade-1"
+          >
+            Hi, I'm <span class="text-accent">Yasser Mohamed</span>
+          </h1>
+          <p
+            class="mt-4 text-xl sm:text-2xl md:text-3xl font-medium text-gray-300 hero-fade-2"
+          >
+            Software Engineer
+          </p>
+          <p class="mt-6 max-w-2xl mx-auto text-lg text-gray-400 hero-fade-3">
+            AWS Certified Solutions Architect & .NET Developer focused on
+            building scalable, cloud-native applications.
+          </p>
+          <div
+            class="mt-10 flex flex-col sm:flex-row justify-center gap-4 hero-fade-4"
+          >
+            <a
+              href="#projects"
+              class="bg-accent hover-bg-accent text-white font-bold py-3 px-8 rounded-lg text-lg transition-colors"
+            >
+              View My Projects
+            </a>
+            <a
+              href="#contact"
+              class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-8 rounded-lg text-lg transition-colors"
+            >
+              Get in Touch
+            </a>
+          </div>
+          <div class="mt-12 flex justify-center space-x-6 hero-fade-5">
+            <a
+              href="https://linkedin.com/in/yasser-mohamed-928a761b2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-gray-400 hover:text-accent transition-colors"
+              title="LinkedIn"
+            >
+              <span class="sr-only">LinkedIn</span>
+              <svg
+                class="w-8 h-8"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                ></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a
+              href="https://github.com/yasser-mohamed1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-gray-400 hover:text-accent transition-colors"
+              title="GitHub"
+            >
+              <span class="sr-only">GitHub</span>
+              <svg
+                class="w-8 h-8"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="mailto:contact.yassermohamed@gmail.com"
+              class="text-gray-400 hover:text-accent transition-colors"
+              title="Email"
+            >
+              <span class="sr-only">Email</span>
+              <svg
+                class="w-8 h-8"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="py-20 sm:py-32">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center">
+            <h2
+              class="section-header text-3xl sm:text-4xl font-extrabold text-white scroll-animate"
+            >
+              About Me
+            </h2>
+          </div>
+
+          <div
+            class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-12 items-center max-w-5xl mx-auto"
+          >
+            <div
+              class="md:col-span-1 flex justify-center scroll-animate"
+              style="transition-delay: 150ms"
+            >
+              <img
+                src="imgs/yasser_mohamed.jpg"
+                alt="Yasser Mohamed"
+                class="w-64 h-auto rounded-lg profile-image-glow"
+              />
+            </div>
+
+            <div class="md:col-span-2">
+              <p
+                class="text-lg sm:text-xl text-gray-300 leading-relaxed text-left scroll-animate"
+                style="transition-delay: 300ms"
+              >
+                Computer Science graduate and AWS Certified Solutions Architect
+                with practical experience in .NET backend development.
+                Proficient in C#, JavaScript, and TypeScript. Skilled in
+                utilizing Azure and AWS cloud services to build, deploy, and
+                optimize scalable applications. Strong problem-solving skills
+                with a focus on clean, maintainable code.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="py-20 sm:py-32 bg-gray-900">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center">
+            <h2
+              class="section-header text-3xl sm:text-4xl font-extrabold text-white scroll-animate"
+            >
+              Technical Skills
+            </h2>
+          </div>
+          <div
+            class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
+          >
+            <div
+              class="card p-6 flex flex-col items-center text-center scroll-animate"
+            >
+              <div class="p-4 bg-gray-800 rounded-full">
+                <svg
+                  class="w-12 h-12 text-accent"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                  />
+                </svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-white">
+                .NET Development
+              </h3>
+              <p class="mt-2 text-gray-400">C#, ASP.NET Core, .Net</p>
+            </div>
+            <div
+              class="card p-6 flex flex-col items-center text-center scroll-animate"
+              style="transition-delay: 100ms"
+            >
+              <div class="p-4 bg-gray-800 rounded-full">
+                <svg
+                  class="w-12 h-12 text-accent"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M5.636 5.636a9 9 0 1012.728 0M12 3v9"
+                  />
+                </svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-white">
+                Web Technologies
+              </h3>
+              <p class="mt-2 text-gray-400">
+                HTML, CSS, JavaScript, TypeScript
+              </p>
+            </div>
+            <div
+              class="card p-6 flex flex-col items-center text-center scroll-animate"
+              style="transition-delay: 200ms"
+            >
+              <div class="p-4 bg-gray-800 rounded-full">
+                <svg
+                  class="w-12 h-12 text-accent"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4"
+                  />
+                </svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-white">Databases</h3>
+              <p class="mt-2 text-gray-400">SQL, NoSQL</p>
+            </div>
+            <div
+              class="card p-6 flex flex-col items-center text-center scroll-animate"
+              style="transition-delay: 0ms"
+            >
+              <div class="p-4 bg-gray-800 rounded-full">
+                <svg
+                  class="w-12 h-12 text-accent"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"
+                  />
+                </svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-white">Cloud Platforms</h3>
+              <p class="mt-2 text-gray-400">AWS, Azure</p>
+            </div>
+            <div
+              class="card p-6 flex flex-col items-center text-center scroll-animate"
+              style="transition-delay: 100ms"
+            >
+              <div class="p-4 bg-gray-800 rounded-full">
+                <svg
+                  class="w-12 h-12 text-accent"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"
+                  />
+                </svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-white">DevOps</h3>
+              <p class="mt-2 text-gray-400">Docker</p>
+            </div>
+            <div
+              class="card p-6 flex flex-col items-center text-center scroll-animate"
+              style="transition-delay: 200ms"
+            >
+              <div class="p-4 bg-gray-800 rounded-full">
+                <svg
+                  class="w-12 h-12 text-accent"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M12 5V3m0 18v-2M12 12a3 3 0 11-6 0 3 3 0 016 0zm6 0a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                </svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-white">
+                Architecture & Tools
+              </h3>
+              <p class="mt-2 text-gray-400">
+                gRPC, Unit Testing, SOLID, Design Patterns
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="py-20 sm:py-32">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2
+              class="section-header text-3xl sm:text-4xl font-extrabold text-white scroll-animate"
+            >
+              Work Experience
+            </h2>
+          </div>
+
+          <div class="relative max-w-3xl mx-auto">
+            <div
+              class="absolute left-1/2 top-0 h-full w-0.5 bg-gray-700 -translate-x-1/2 hidden md:block"
+            ></div>
+            <div
+              class="absolute left-4 top-0 h-full w-0.5 bg-gray-700 md:hidden"
+            ></div>
+            <div class="timeline-item mt-8 scroll-animate">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content right card rounded-lg p-6 shadow-lg">
+                <span class="text-sm font-medium text-gray-400"
+                  >Oct 2025 - Present</span
+                >
+                <h3 class="text-xl font-bold text-white mt-1">
+                  Full-Stack .NET Developer Trainee
+                </h3>
+                <p class="text-lg font-semibold text-accent mt-1">
+                  ITI (Information Technology Institute)
+                </p>
+                <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                  <li>
+                    Enrolled in an intensive, project-focused training program.
+                  </li>
+                  <li>
+                    Building comprehensive skills as a Full-Stack.NET Developer
+                    with specialized skills in BI and Microsoft Dynamics CRM.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item mt-8 scroll-animate">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content left card rounded-lg p-6 shadow-lg">
+                <span class="text-sm font-medium text-gray-400"
+                  >Aug 2025 - Sep 2025</span
+                >
+                <h3 class="text-xl font-bold text-white mt-1">
+                  Backend Engineer Intern
+                </h3>
+                <p class="text-lg font-semibold text-accent mt-1">
+                  AlasilaCX | الأصيلة - تجربة العميل
+                </p>
+                <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                  <li>
+                    Gained practical experience in backend development using.NET
+                    technologies.
+                  </li>
+                  <li>
+                    Applied key concepts: SOLID, OOP, Authentication, N-Tier &
+                    Microservice Architecture, and Design Patterns.
+                  </li>
+                  <li>
+                    Contributed to building an Examination System API, applying
+                    best practices for scalability and maintainability.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item mt-8 scroll-animate">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content right card rounded-lg p-6 shadow-lg">
+                <span class="text-sm font-medium text-gray-400"
+                  >Aug 2023 - Sep 2023</span
+                >
+                <h3 class="text-xl font-bold text-white mt-1">
+                  .NET Developer Intern
+                </h3>
+                <p class="text-lg font-semibold text-accent mt-1">ITI</p>
+                <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                  <li>
+                    Gained hands-on experience with the .NET tech stack,
+                    mastering essential tools and frameworks.
+                  </li>
+                  <li>
+                    Collaborated on a team project utilizing ASP.NET,
+                    demonstrating effective teamwork.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item mt-8 scroll-animate">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content left card rounded-lg p-6 shadow-lg">
+                <span class="text-sm font-medium text-gray-400">Nov 2022</span>
+                <h3 class="text-xl font-bold text-white mt-1">
+                  Software Engineering Intern
+                </h3>
+                <p class="text-lg font-semibold text-accent mt-1">
+                  Orange Digital Center (Hackathon)
+                </p>
+                <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                  <li>
+                    Designed and developed games using the SFML library in C++,
+                    integrating advanced math and physics concepts.
+                  </li>
+                  <li>
+                    Achieved 4th place in the competition, showcasing creativity
+                    and strong problem-solving skills.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item mt-8 scroll-animate">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content right card rounded-lg p-6 shadow-lg">
+                <span class="text-sm font-medium text-gray-400"
+                  >Jul 2022 - Aug 2022</span
+                >
+                <h3 class="text-xl font-bold text-white mt-1">
+                  Desktop Application Developer Intern
+                </h3>
+                <p class="text-lg font-semibold text-accent mt-1">TIEC</p>
+                <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                  <li>
+                    Developed desktop applications using.NET and C#, focusing on
+                    solving real-world problems.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="py-20 sm:py-32 bg-gray-900">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2
+              class="section-header text-3xl sm:text-4xl font-extrabold text-white scroll-animate"
+            >
+              My Projects
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div
+              class="card rounded-lg shadow-lg overflow-hidden flex flex-col scroll-animate"
+            >
+              <img
+                src="imgs/tradof-project.png"
+                alt="Tradof Project Screenshot"
+                class="w-full aspect-video object-cover"
+              />
+              <div class="p-6 flex-grow">
+                <h3 class="text-2xl font-bold text-white">
+                  Tradof - Translation Management Platform
+                </h3>
+                <p class="mt-3 text-gray-300">
+                  A comprehensive web system for translation companies to manage
+                  clients, translators, and projects, featuring automated
+                  invoicing, subscription handling, and real-time chat.
+                </p>
+              </div>
+              <div class="p-6 pt-0">
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="tech-tag">ASP.NET Core Web API</span>
+                  <span class="tech-tag">React.js</span>
+                  <span class="tech-tag">Full-Stack</span>
+                  <span class="tech-tag">Real-time Chat</span>
+                </div>
+                <a
+                  href="https://github.com/yasser-mohamed1/Tradof"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-accent hover:text-cyan-300 font-medium transition-colors"
+                >
+                  View on GitHub
+                  <svg
+                    class="w-5 h-5 ml-2"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                    ></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div
+              class="card rounded-lg shadow-lg overflow-hidden flex flex-col scroll-animate"
+              style="transition-delay: 150ms"
+            >
+              <img
+                src="imgs/gym-project.png"
+                alt="Gym Management System Screenshot"
+                class="w-full aspect-video object-cover"
+              />
+              <div class="p-6 flex-grow">
+                <h3 class="text-2xl font-bold text-white">
+                  Gym Management System
+                </h3>
+                <p class="mt-3 text-gray-300">
+                  Built a scalable Gym Management System using ASP.NET Core,
+                  adhering to Clean Architecture principles. Leveraged CQRS and
+                  the Mediator pattern.
+                </p>
+                <p class="mt-2 text-gray-400">
+                  <strong class="text-gray-200">Features:</strong> Create and
+                  manage gym profiles and flexible membership plans.
+                </p>
+              </div>
+              <div class="p-6 pt-0">
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="tech-tag">ASP.NET Core</span>
+                  <span class="tech-tag">Clean Architecture</span>
+                  <span class="tech-tag">CQRS</span>
+                  <span class="tech-tag">Mediator</span>
+                </div>
+                <a
+                  href="https://github.com/yasser-mohamed1/Gym-Management-System"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-accent hover:text-cyan-300 font-medium transition-colors"
+                >
+                  View on GitHub
+                  <svg
+                    class="w-5 h-5 ml-2"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                    ></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div
+              class="card rounded-lg shadow-lg overflow-hidden flex flex-col scroll-animate"
+            >
+              <img
+                src="imgs/elearning-project.jpg"
+                alt="E-Learning System Screenshot"
+                class="w-full aspect-video object-cover"
+              />
+              <div class="p-6 flex-grow">
+                <h3 class="text-2xl font-bold text-white">
+                  E-Learning Management System
+                </h3>
+                <p class="mt-3 text-gray-300">
+                  Developed a comprehensive platform enabling teachers to manage
+                  subjects/quizzes, and students to book classes, access
+                  resources, and take quizzes.
+                </p>
+                <p class="mt-2 text-gray-400">
+                  <strong class="text-gray-200">Features:</strong> Subject
+                  management, teacher search, and personalized learning.
+                </p>
+              </div>
+              <div class="p-6 pt-0">
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="tech-tag">.NET</span>
+                  <span class="tech-tag">SQL</span>
+                  <span class="tech-tag">Web API</span>
+                </div>
+                <a
+                  href="https://github.com/yasser-mohamed1/EducationalPlatform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-accent hover:text-cyan-300 font-medium transition-colors"
+                >
+                  View on GitHub
+                  <svg
+                    class="w-5 h-5 ml-2"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                    ></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div
+              class="card rounded-lg shadow-lg overflow-hidden flex flex-col scroll-animate"
+              style="transition-delay: 150ms"
+            >
+              <img
+                src="imgs/chatapp-project.jpg"
+                alt="P2P Chat App Screenshot"
+                class="w-full aspect-video object-cover"
+              />
+              <div class="p-6 flex-grow">
+                <h3 class="text-2xl font-bold text-white">
+                  Chat Application Peer-to-Peer
+                </h3>
+                <p class="mt-3 text-gray-300">
+                  Built a C# P2P chat app using TCP for messaging and UDP for
+                  peer discovery over a local network. Utilized .NET WinForms
+                  for the interface.
+                </p>
+                <p class="mt-2 text-gray-400">
+                  <strong class="text-gray-200">Features:</strong> Asynchronous
+                  communication, unique peer names, and real-time messaging.
+                </p>
+              </div>
+              <div class="p-6 pt-0">
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="tech-tag">C#</span>
+                  <span class="tech-tag">.NET WinForms</span>
+                  <span class="tech-tag">TCP/UDP</span>
+                  <span class="tech-tag">Networking</span>
+                </div>
+                <a
+                  href="https://github.com/yasser-mohamed1/Chat-Application-TCP-P2P-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-accent hover:text-cyan-300 font-medium transition-colors"
+                >
+                  View on GitHub
+                  <svg
+                    class="w-5 h-5 ml-2"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                    ></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="certificates" class="py-20 sm:py-32">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2
+              class="section-header text-3xl sm:text-4xl font-extrabold text-white scroll-animate"
+            >
+              Certifications & Education
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="text-center md:text-left scroll-animate">
+              <h3 class="text-2xl font-bold text-white mb-6">Certifications</h3>
+              <ul class="space-y-4">
+                <li>
+                  <a
+                    href="https://drive.google.com/file/d/1zSP6Gau7Hn7SKZ1BqRKb9JbFW2hDI3Yd/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-center md:justify-start text-gray-300 hover:text-accent transition-colors"
+                  >
+                    <svg
+                      class="w-6 h-6 text-accent mr-3 flex-shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    <span class="text-lg"
+                      >Backend Engineering Internship - AlasilaCX</span
+                    >
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href=""
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-center md:justify-start text-gray-300 hover:text-accent transition-colors"
+                  >
+                    <svg
+                      class="w-6 h-6 text-accent mr-3 flex-shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    <span class="text-lg"
+                      >AWS Certified Solutions Architect - Associate</span
+                    >
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://drive.google.com/file/d/1xQ5QhuU2q2ZYirgs2Esv-UnHxPfbAYbG/view"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-center md:justify-start text-gray-300 hover:text-accent transition-colors"
+                  >
+                    <svg
+                      class="w-6 h-6 text-accent mr-3 flex-shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    <span class="text-lg"
+                      >AWS Certified Cloud Practitioner</span
+                    >
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://drive.google.com/file/d/17vB_nw1Cq4GfFDUwNRE2ef310zi5OWQy/view"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-center md:justify-start text-gray-300 hover:text-accent transition-colors"
+                  >
+                    <svg
+                      class="w-6 h-6 text-accent mr-3 flex-shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    <span class="text-lg"
+                      >Software Engineering Hackathon - Orange Digital
+                      Center</span
+                    >
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div
+              class="text-center md:text-left scroll-animate"
+              style="transition-delay: 150ms"
+            >
+              <h3 class="text-2xl font-bold text-white mb-6">Education</h3>
+              <ul class="space-y-4">
+                <li class="flex items-center justify-center md:justify-start">
+                  <svg
+                    class="w-6 h-6 text-accent mr-3 flex-shrink-0"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.084a1 1 0 0 0-.019 1.838l8.57 3.908a2 2 0 0 0 1.66 0l8.57-3.908z"
+                    ></path>
+                    <path
+                      d="M2 12.83v4.24a1 1 0 0 0 .5.866l8.5 3.9a2 2 0 0 0 1.992 0l8.5-3.9a1 1 0 0 0 .5-.866v-4.24"
+                    ></path>
+                    <path
+                      d="M22 12.83v4.24a1 1 0 0 1-.5.866l-8.5 3.9a2 2 0 0 1-1.992 0l-8.5-3.9a1 1 0 0 1-.5-.866v-4.24"
+                    ></path>
+                  </svg>
+                  <span class="text-lg text-gray-300">
+                    <strong class="text-white"
+                      >Bachelor Computer Science</strong
+                    >
+                    (GPA: Very Good)
+                    <br />
+                    <span class="text-gray-400">South Valley University</span>
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-20 sm:py-32 bg-gray-900">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+              <h2
+                class="section-header text-3xl sm:text-4xl font-extrabold text-white scroll-animate"
+              >
+                Get In Touch
+              </h2>
+              <p
+                class="mt-8 text-lg sm:text-xl text-gray-300 leading-relaxed max-w-3xl mx-auto scroll-animate"
+                style="transition-delay: 150ms"
+              >
+                I'm always open to discussing new projects, creative ideas, or
+                opportunities to be part of your vision. Feel free to reach out.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div class="space-y-6">
+                <a
+                  href="mailto:contact.yassermohamed@gmail.com"
+                  class="flex items-center p-4 card contact-card-link rounded-lg scroll-animate"
+                >
+                  <div class="p-3 bg-gray-800 rounded-full mr-4">
+                    <svg
+                      class="w-6 h-6 text-accent"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                      ></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-lg font-semibold text-white">Email</h4>
+                    <p class="text-gray-400">contact.yassermohamed@gmail.com</p>
+                  </div>
+                </a>
+                <a
+                  href="tel:+201094211237"
+                  class="flex items-center p-4 card contact-card-link rounded-lg scroll-animate"
+                  style="transition-delay: 150ms"
+                >
+                  <div class="p-3 bg-gray-800 rounded-full mr-4">
+                    <svg
+                      class="w-6 h-6 text-accent"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-lg font-semibold text-white">Phone</h4>
+                    <p class="text-gray-400">+20 109 421 1237</p>
+                  </div>
+                </a>
+                <a
+                  href="https://linkedin.com/in/yasser-mohamed-928a761b2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center p-4 card contact-card-link rounded-lg scroll-animate"
+                  style="transition-delay: 300ms"
+                >
+                  <div class="p-3 bg-gray-800 rounded-full mr-4">
+                    <svg
+                      class="w-6 h-6 text-accent"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      ></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-lg font-semibold text-white">LinkedIn</h4>
+                    <p class="text-gray-400">View Profile</p>
+                  </div>
+                </a>
+                <div
+                  class="flex items-center p-4 card rounded-lg scroll-animate"
+                  style="transition-delay: 450ms"
+                >
+                  <div class="p-3 bg-gray-800 rounded-full mr-4">
+                    <svg
+                      class="w-6 h-6 text-accent"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                      ></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-lg font-semibold text-white">Location</h4>
+                    <p class="text-gray-400">Egypt</p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="card p-6 sm:p-8 scroll-animate"
+                style="transition-delay: 150ms"
+              >
+                <form
+                  id="contactForm"
+                  action="https://formspree.io/f/xldoyyad"
+                  method="POST"
+                >
+                  <div
+                    id="form-message"
+                    class="hidden mb-4 p-3 rounded-lg text-center font-medium"
+                  ></div>
+                  <div class="space-y-6">
+                    <div>
+                      <label
+                        for="name"
+                        class="block text-sm font-medium text-gray-300"
+                        >Your Name</label
+                      >
+                      <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        required
+                        class="mt-1 block w-full px-4 py-3 rounded-lg bg-gray-800 border-gray-700 text-white focus:outline-none focus:border-accent focus:ring-1 ring-accent"
+                      />
+                    </div>
+                    <div>
+                      <label
+                        for="email"
+                        class="block text-sm font-medium text-gray-300"
+                        >Your Email</label
+                      >
+                      <input
+                        type="email"
+                        name="email"
+                        id="email"
+                        required
+                        class="mt-1 block w-full px-4 py-3 rounded-lg bg-gray-800 border-gray-700 text-white focus:outline-none focus:border-accent focus:ring-1 ring-accent"
+                      />
+                    </div>
+                    <div>
+                      <label
+                        for="message"
+                        class="block text-sm font-medium text-gray-300"
+                        >Message</label
+                      >
+                      <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        required
+                        class="mt-1 block w-full px-4 py-3 rounded-lg bg-gray-800 border-gray-700 text-white focus:outline-none focus:border-accent focus:ring-1 ring-accent"
+                      ></textarea>
+                    </div>
+                    <div>
+                      <button
+                        type="submit"
+                        class="w-full bg-accent hover-bg-accent text-white font-bold py-3 px-8 rounded-lg text-lg transition-colors"
+                      >
+                        Send Message
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800">
+      <div
+        class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 text-center"
+      >
+        <p class="text-gray-500">
+          &copy; <span id="current-year"></span> Yasser Mohamed. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
